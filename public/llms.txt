@@ -1,0 +1,17 @@
+# Adam Logman
+
+> Personal portfolio of Adam Logman — AI Engineer, Data Scientist, educator, and community leader. Building scalable ML, computer vision, NLP, and RAG systems, and leading Google Developer Groups on Campus at the University of Khartoum.
+
+## Pages
+
+- [Home](/): Introduction, featured skills, featured projects, recent achievements, and contact.
+- [About](/about): Story, career journey, passions, leadership philosophy, values, goals, and timeline.
+- [Experience](/experience): Data Scientist at AirQo, AI Agent Intern at NeuralSeek, and Cambridge Physics teacher.
+- [Projects](/projects): AI, ML, computer vision, NLP, RAG, Python libraries, data science, and open-source projects.
+- [Leadership](/leadership): Google Developer Groups on Campus — bootcamps, hackathons, mentorship, milestones.
+- [Teaching](/teaching): Physics, AI, ML, computer vision, and Python — workshops, bootcamps, mentorship.
+- [Research](/research): Research papers, technical articles, Medium posts, tutorials, blog posts, and talks.
+- [Awards](/awards): Kaggle Expert, Top 100 Zindi, former #1 in Sudan, competitions, certificates.
+- [Resume](/resume): Structured CV with a download link.
+- [Gallery](/gallery): Photos from conferences, teaching, GDG events, hackathons, workshops, portraits.
+- [Contact](/contact): Email, LinkedIn, GitHub, contact form, and meeting scheduler.
